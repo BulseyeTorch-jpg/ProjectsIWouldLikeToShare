@@ -14,6 +14,7 @@ Imperfect_Continuous = ["estaba","estabas","estaba","estamos","estáis","están"
 Present_Perfect = ["he","has","ha","hemos","habeis","han"]
 Immediate_Future = ["voy","vas","va","vamos","vais","van"]
 Subjunctive = [] #Maybe 'Present' is just a form of it or something
+Reflexive_Filter = [] #Reflexive can be applied to ANY tense
 Irregular_Imperfect = [] #Easiest one by far
 Irregular_Present = []
 Irregular_That = []
