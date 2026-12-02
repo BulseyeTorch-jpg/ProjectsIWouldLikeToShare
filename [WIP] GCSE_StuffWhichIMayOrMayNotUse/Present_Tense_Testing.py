@@ -5,8 +5,8 @@ Present = [["o","as","a","amos","áis","an"],["o","es","e","emos","éis","en"],[
 Irregular_Present = []
 Total_Attempts, Attempts, Mistakes = int(input("How many attempts would you like?")), 0, 0
 while Attempts != Total_Attempts: 
-     Asked_Spanish = pass
-    Attempts += 1
+     Asked_Spanish = input("Leeeeeak")
+     Attempts += 1
 
 #Abbreviations will go something like "F[irst word]_S[econd word]" [for fuctions maybe [I guess that could be why I use them]]
 #I might exclude 'Irregular' verbs or sort them into their own categor[y/ies] Idk
