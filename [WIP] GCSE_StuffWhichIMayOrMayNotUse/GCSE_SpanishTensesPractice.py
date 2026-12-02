@@ -1,5 +1,6 @@
 import time, random
-Infinite_Verbs_List = [
+Infinitive_Verbs_List = [
+"escuchar", "comer", "vivir"
 ]
 Present = [["o","as","a","amos","áis","an"],["o","es","e","emos","éis","en"],["o","es","e","imos","ís","en"]]
 Preterite = [["é","aste","ó","amos","asteís","aron"],["í","iste","ió","imos","isteis","ieron"],["í","iste","ió","imos","isteis","ieron"]]
@@ -24,6 +25,6 @@ Irregular_IllJustCoverThemNextTimeAndAllElseIMissed = []
 #Level 1: It's just conjugating [a/some] word[s] w/o any additional stuff
 #Level 2: Phrases with Level 1 stuff
 #Level 3: Full sentences (I guess)
-#Other stuff: Accounting for accents [e.g: "i" instead of "í"],
+#Other stuff: Accounting for accents [e.g: "i" instead of "í"], Spanish2Englsh/English2Spanish toggle
 # Deciding between togglable stuff in 1 file only or over multiple files,
 # Actually being 100% accurate, fast & efficient (cuz why else would I be making this)
