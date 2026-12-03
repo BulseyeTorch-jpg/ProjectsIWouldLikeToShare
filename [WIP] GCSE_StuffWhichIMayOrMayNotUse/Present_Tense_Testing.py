@@ -5,6 +5,7 @@ Present = [["o","as","a","amos","áis","an"],["o","es","e","emos","éis","en"],[
 Irregular_Present = []
 Total_Attempts, Attempts, Mistakes = int(input("How many attempts would you like?")), 0, 0
 while Attempts != Total_Attempts: 
+     ar_er_ir = random.randint(0, 2)
      Asked_Spanish = input("Leeeeeak")
      Attempts += 1
 
