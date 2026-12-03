@@ -6,6 +6,8 @@ Irregular_Present = []
 Total_Attempts, Attempts, Mistakes = int(input("How many attempts would you like?")), 0, 0
 while Attempts != Total_Attempts: 
      ar_er_ir = random.randint(0, 2)
+     Infinitive  = Infinitive_Verbs_List[random.randint(0,-1)]
+     print(Infinitive)
      Asked_Spanish = input("Leeeeeak")
      Attempts += 1
 
