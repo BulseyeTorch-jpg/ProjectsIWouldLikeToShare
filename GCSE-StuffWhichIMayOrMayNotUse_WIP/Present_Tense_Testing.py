@@ -5,10 +5,16 @@ Present = [["o","as","a","amos","áis","an"],["o","es","e","emos","éis","en"],[
 Irregular_Present = []
 Total_Attempts, Attempts, Mistakes = int(input("How many attempts would you like?")), 0, 0
 while Attempts != Total_Attempts: 
-     ar_er_ir = random.randint(0, 2)
-     Infinitive  = Infinitive_Verbs_List[random.randint(0,-1)]
+     ArErIr = random.randint(0, 2)
+     print(ArErIr)
+     Chosen = Infinitive_Verbs_List[ArErIr]
+     print(Chosen)
+     Infinitive = random.randint(0, (len(Chosen)-1))
      print(Infinitive)
-     Asked_Spanish = input("Leeeeeak")
+     #Check = ArErIr[Chosen]
+     #if Infinitive == Check: 
+     #     Asked_Spanish = input("Leeeeeak")
+     Asked_Spanish = input("Leeeeeak")1
      Attempts += 1
 
 #Abbreviations will go something like "F[irst word]_S[econd word]" [for fuctions maybe [I guess that could be why I use them]]
