@@ -1,20 +1,16 @@
 import random, time
-Infinitive_Verbs_List = [["escuchar"],["comer"],["vivir"]]
+Infinitive_Verbs_List = [["escuchar","gustar"],["comer","beber"],["vivir","escribir"]]
 Translated_Infinitive_Verbs_list = ["","",""]
 Present = [["o","as","a","amos","áis","an"],["o","es","e","emos","éis","en"],["o","es","e","imos","ís","en"]]
 Irregular_Present = []
-Total_Attempts, Attempts, Mistakes = int(input("How many attempts would you like?")), 0, 0
+Attempts, Mistakes, Total_Attempts = 0, 0, 1 #int(input("How many attempts would you like?"))
 while Attempts != Total_Attempts: 
      ArErIr = random.randint(0, 2)
-     print(ArErIr)
-     Chosen = Infinitive_Verbs_List[ArErIr]
-     print(Chosen)
-     Infinitive = random.randint(0, (len(Chosen)-1))
-     print(Infinitive)
-     #Check = ArErIr[Chosen]
-     #if Infinitive == Check: 
-     #     Asked_Spanish = input("Leeeeeak")
-     Asked_Spanish = input("Leeeeeak")1
+     Chosen_ArErIr = Infinitive_Verbs_List[ArErIr]
+     print(Chosen_ArErIr)
+     Chosen_Inf = random.randint(0, (len(Chosen_ArErIr)-1))
+     print(Chosen_Inf)
+     Asked_Spanish = input("Leeeeeak")
      Attempts += 1
 
 #Abbreviations will go something like "F[irst word]_S[econd word]" [for fuctions maybe [I guess that could be why I use them]]
