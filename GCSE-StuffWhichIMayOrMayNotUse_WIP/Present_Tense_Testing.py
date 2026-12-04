@@ -3,14 +3,18 @@ Infinitive_Verbs_List = [["escuchar","gustar"],["comer","beber"],["vivir","escri
 Translated_Infinitive_Verbs_list = ["","",""]
 Present = [["o","as","a","amos","áis","an"],["o","es","e","emos","éis","en"],["o","es","e","imos","ís","en"]]
 Irregular_Present = []
+Reflexive_Start = " "
 Attempts, Mistakes, Total_Attempts = 0, 0, 1 #int(input("How many attempts would you like?"))
 while Attempts != Total_Attempts: 
-     ArErIr = random.randint(0, 2)
-     Chosen_ArErIr = Infinitive_Verbs_List[ArErIr]
-     print(Chosen_ArErIr)
-     Inf = random.randint(0, (len(Chosen_ArErIr)-1))
-     Chosen_Inf = Infinitive_Verbs_List[ArErIr][Inf]
-     print(Chosen_Inf)
+     ArErIr = random.randint(0,2)
+     C_ArErIr = Infinitive_Verbs_List[ArErIr] #'C' means 'Chosen'
+     print(C_ArErIr)
+     Inf = random.randint(0, (len(C_ArErIr)-1))
+     C_Inf = Infinitive_Verbs_List[ArErIr][Inf]
+     print(C_Inf)
+     Ending = random.randint(0,5)
+     if C_Inf[-2]+C_Inf[-1] == "ar" or C_Inf[-2]+C_Inf[-1] == "er" or C_Inf[-2]+C_Inf[-1] == "ir":
+          pass
      #Asked_Spanish = input("Leeeeeak")
      Attempts += 1
 
