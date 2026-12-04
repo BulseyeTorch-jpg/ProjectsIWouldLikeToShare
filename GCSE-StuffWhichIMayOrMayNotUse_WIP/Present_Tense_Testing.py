@@ -13,8 +13,9 @@ while Attempts != Total_Attempts:
      C_Inf = Infinitive_Verbs_List[ArErIr][Inf]
      print(C_Inf)
      Ending = random.randint(0,5)
-     if C_Inf[-2]+C_Inf[-1] == "ar" or C_Inf[-2]+C_Inf[-1] == "er" or C_Inf[-2]+C_Inf[-1] == "ir":
-          pass
+     if C_Inf[-2]+C_Inf[-1] == "ar" or "er" or "ir":
+          ToBeRemoved = C_Inf[-2]+C_Inf[-1]
+          print(ToBeRemoved)
      #Asked_Spanish = input("Leeeeeak")
      Attempts += 1
 
