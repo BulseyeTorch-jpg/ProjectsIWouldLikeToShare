@@ -9,7 +9,7 @@ if C_Inf[-2]+C_Inf[-1] == "ar" or "er" or "ir":
     ToBeRemoved = C_Inf[-2]+C_Inf[-1]
     print(ToBeRemoved)
     print(C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1])
-else: 
+else: #Idk why this isn't working :(
     print(C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1])
     ToBeRemoved = C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1]
     print(ToBeRemoved)
