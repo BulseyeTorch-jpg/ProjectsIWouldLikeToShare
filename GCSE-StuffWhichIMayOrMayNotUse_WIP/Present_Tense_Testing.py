@@ -8,9 +8,10 @@ while Attempts != Total_Attempts:
      ArErIr = random.randint(0, 2)
      Chosen_ArErIr = Infinitive_Verbs_List[ArErIr]
      print(Chosen_ArErIr)
-     Chosen_Inf = random.randint(0, (len(Chosen_ArErIr)-1))
+     Inf = random.randint(0, (len(Chosen_ArErIr)-1))
+     Chosen_Inf = Infinitive_Verbs_List[ArErIr][Inf]
      print(Chosen_Inf)
-     Asked_Spanish = input("Leeeeeak")
+     #Asked_Spanish = input("Leeeeeak")
      Attempts += 1
 
 #Abbreviations will go something like "F[irst word]_S[econd word]" [for fuctions maybe [I guess that could be why I use them]]
