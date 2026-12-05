@@ -5,20 +5,10 @@ import random, time
 #TestRandint = random.randint(0,(len(TestList)-1))
 #print(TestRandint)
 C_Inf = input("Go on: ")
-if C_Inf[-2]+C_Inf[-1] == "ar" or "er" or "ir":
+if C_Inf[-2]+C_Inf[-1] in ("ar", "er", "ir"):
     ToBeRemoved = C_Inf[-2]+C_Inf[-1]
     print(ToBeRemoved)
-    print(C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1])
 else: #Ignore this comment: same as 'elif C_Inf[-4]+C_Inf[-3]+C_Inf[-2]+C_Inf[-1] == "arse" or "erse" or "irse":'
-    print(C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1])
-    ToBeRemoved = C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1]
-    print(ToBeRemoved)
-time.sleep(1)
-if C_Inf[-4]+C_Inf[-3]+C_Inf[-2]+C_Inf[-1] == "arse" or "erse" or "irse":
-    print(C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1])
-    ToBeRemoved = C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1]
-    print(ToBeRemoved)
-else:
     print(C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1])
     ToBeRemoved = C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1]
     print(ToBeRemoved)
