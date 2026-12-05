@@ -3,6 +3,7 @@ Infinitive_Verbs_List = [["escuchar","gustar"],["comer","beber"],["vivir","escri
 Translated_Infinitive_Verbs_list = ["","",""]
 Present = [["o","as","a","amos","áis","an"],["o","es","e","emos","éis","en"],["o","es","e","imos","ís","en"]]
 Irregular_Present = []
+Reflex_Check = False
 Reflexive_Start = " "
 Attempts, Mistakes, Total_Attempts = 0, 0, 1 #int(input("How many attempts would you like?"))
 while Attempts != Total_Attempts: 
@@ -16,9 +17,11 @@ while Attempts != Total_Attempts:
      if C_Inf[-2]+C_Inf[-1] in ("ar", "er", "ir"):
           ToBeRemoved = C_Inf[-2] + C_Inf[-1]
           print(ToBeRemoved)
+          Reflex_Check = False
      else: #Ignore this comment: same as 'elif C_Inf[-4]+C_Inf[-3]+C_Inf[-2]+C_Inf[-1] == "arse" or "erse" or "irse":'
           ToBeRemoved = C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1]
           print(ToBeRemoved)
+          Reflex_Check = True
      print("Leeeeeak")
      #Asked_Spanish = input("Leeeeeak")
      Attempts += 1
