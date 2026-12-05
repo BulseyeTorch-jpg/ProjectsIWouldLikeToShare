@@ -1,10 +1,12 @@
 import time, random
 Infinitive_Verbs_List = [
-"escuchar", "comer", "vivir"
+["escuchar","gustar"],
+["comer","beber"],
+["vivir","escribir"]
 ]
 Present = [["o","as","a","amos","áis","an"],["o","es","e","emos","éis","en"],["o","es","e","imos","ís","en"]]
 Preterite = [["é","aste","ó","amos","asteís","aron"],["í","iste","ió","imos","isteis","ieron"],["í","iste","ió","imos","isteis","ieron"]]
-Imperfect = [["aba","abas","aba","ábamos","abais","aban"]["ía","ías","ía","íamos","íais","ían"]["ía","ías","ía","íamos","íais","ían"]]
+Imperfect = [["aba","abas","aba","ábamos","abais","aban"],["ía","ías","ía","íamos","íais","ían"],["ía","ías","ía","íamos","íais","ían"]]
 Future_Simple = ["é","ás","á","emos","eis","án"]
 Conditional = ["ía","ías","ía","íamos","íais","ían"]
 Present_Continuous = ["estoy","estás","está","estamos","estáis","están"]
