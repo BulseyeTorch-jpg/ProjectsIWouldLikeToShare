@@ -13,9 +13,13 @@ while Attempts != Total_Attempts:
      C_Inf = Infinitive_Verbs_List[ArErIr][Inf]
      print(C_Inf)
      Ending = random.randint(0,5)
-     if C_Inf[-2]+C_Inf[-1] == "ar" or "er" or "ir":
-          ToBeRemoved = C_Inf[-2]+C_Inf[-1]
+     if C_Inf[-2]+C_Inf[-1] in ("ar", "er", "ir"):
+          ToBeRemoved = C_Inf[-2] + C_Inf[-1]
           print(ToBeRemoved)
+     else: #Ignore this comment: same as 'elif C_Inf[-4]+C_Inf[-3]+C_Inf[-2]+C_Inf[-1] == "arse" or "erse" or "irse":'
+          ToBeRemoved = C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1]
+          print(ToBeRemoved)
+     print("Leeeeeak")
      #Asked_Spanish = input("Leeeeeak")
      Attempts += 1
 
