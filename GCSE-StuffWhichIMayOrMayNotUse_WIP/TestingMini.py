@@ -13,7 +13,7 @@ else: #Ignore this comment: same as 'elif C_Inf[-4]+C_Inf[-3]+C_Inf[-2]+C_Inf[-1
     print(C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1])
     ToBeRemoved = C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1]
     print(ToBeRemoved)
-
+time.sleep(1)
 if C_Inf[-4]+C_Inf[-3]+C_Inf[-2]+C_Inf[-1] == "arse" or "erse" or "irse":
     print(C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1])
     ToBeRemoved = C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1]
@@ -22,3 +22,8 @@ else:
     print(C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1])
     ToBeRemoved = C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1]
     print(ToBeRemoved)
+time.sleep(1)
+if C_Inf[-1] == "r": 
+    print("Rs_R_Us")
+else:
+    print("We_R_Us")
