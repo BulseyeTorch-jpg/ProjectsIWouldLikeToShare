@@ -2,7 +2,7 @@ import random, time
 Infinitive_Verbs_List = [
      ["escuchar","gustar","acostarse","ducharse","despertarse"],
      ["comer","beber"],
-     ["vivir","escribir","ir","ir","ir"]
+     ["vivir","escribir","ir","ir","ir","irse","irse","irse"]
      ]
 Irregular_Present_List = [
     ["estar"],
@@ -28,7 +28,7 @@ while Attempts != Total_Attempts:
           Reflex_Check = True
      Ending = random.randint(0,5)
      Slot, C_Reflexive_Start = Present[ArErIr][Ending], Reflexive_Start[Ending]
-     def Conjugation(C_I, R_Check, C_R_S, Pres): 
+     def Conjugation(C_I, R_Check, C_R_S, Pres, End): 
           Inf_Length = len(C_I) - 2
           print(C_I)
           if R_Check == True: 
@@ -39,16 +39,16 @@ while Attempts != Total_Attempts:
           print(C_I)
 
           match C_I:
-               case "" if R_Check == True:
+               case "me "|"te "|"se "|"nos "|"os "|"se ": #irse
                     Jug = "Whipperwhippersnapper!"
-               case "" if R_Check == False:
+               case "" if R_Check == False: #ir
                     Jug = "Whippersnapper!"
                case _:
                     Jug = C_I + Pres
 
           print(Jug)
           return Jug
-     Conjugated = Conjugation(C_Inf, Reflex_Check, C_Reflexive_Start, Slot)
+     Conjugated = Conjugation(C_Inf, Reflex_Check, C_Reflexive_Start, Slot, Ending)
      print("Leeeeeak")
      #Asked_Spanish = input("Leeeeeak")
      Attempts += 1
