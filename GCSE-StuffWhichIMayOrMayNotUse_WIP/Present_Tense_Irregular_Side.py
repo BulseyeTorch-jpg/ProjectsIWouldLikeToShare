@@ -14,6 +14,7 @@ Present = [["o","as","a","amos","áis","an"],["o","es","e","emos","éis","en"],[
 Reflex_Check = False
 Reflexive_Start = ["me","te","se","nos","os","se"]
 Attempts, Mistakes, Total_Attempts = 0, 0, 1 #int(input("How many attempts would you like?"))
+
 while Attempts != Total_Attempts: 
      ArErIr = random.randint(0,2)
      C_ArErIr = Infinitive_Verbs_List[ArErIr] #'C' means 'Chosen'
