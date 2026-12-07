@@ -29,7 +29,6 @@ while Attempts != Total_Attempts:
      Slot, C_Reflexive_Start = Present[ArErIr][Ending], Reflexive_Start[Ending]
      def Conjugation(C_I, R_Check, C_R_S, Pres): 
           Inf_Length = len(C_I) - 2
-          print(C_R_S)
           print(C_I)
           if R_Check == True: 
                C_I = C_I[:-4] #removes last 4 letters of the string variable
@@ -37,8 +36,11 @@ while Attempts != Total_Attempts:
           elif R_Check == False:
                C_I = C_I[:-2] #Ain't NO way this worked, Pran's goated yet again
           print(C_I)
+
           match C_I:
-               case "":
+               case "" if R_Check == True:
+                    Jug = "Whipperwhippersnapper!"
+               case "" if R_Check == False:
                     Jug = "Whippersnapper!"
                case _:
                     Jug = C_I + Pres
