@@ -1,10 +1,14 @@
 import random, time
-Infinitive_Verbs_List = [["escuchar","gustar"],["comer","beber"],["vivir","escribir"]]
+Infinitive_Verbs_List = [
+     ["escuchar","gustar","acostarse","ducharse","despertarse"],
+     ["comer","beber"],
+     ["vivir","escribir"]
+     ]
 Translated_Infinitive_Verbs_list = ["","",""]
 Present = [["o","as","a","amos","áis","an"],["o","es","e","emos","éis","en"],["o","es","e","imos","ís","en"]]
 Irregular_Present = []
 Reflex_Check = False
-Reflexive_Start = " "
+Reflexive_Start = ["me","te","se","nos","os","se"]
 Attempts, Mistakes, Total_Attempts = 0, 0, 1 #int(input("How many attempts would you like?"))
 while Attempts != Total_Attempts: 
      ArErIr = random.randint(0,2)
@@ -20,19 +24,21 @@ while Attempts != Total_Attempts:
           ToBeRemoved = C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1]
           Reflex_Check = True
      Ending = random.randint(0,5)
-     Slot = Present[ArErIr][Ending]
-     def Conjugation(C_I, TBR, R_Check, Pres): 
+     Slot, C_Reflexive_Start = Present[ArErIr][Ending], Reflexive_Start[Ending]
+     def Conjugation(C_I, R_Check, C_R_S, Pres): 
           Inf_Length = len(C_I) - 2
+          print(C_R_S)
           print(C_I)
           if R_Check == True: 
                C_I = C_I[:-4] #removes last 4 letters of the string variable
+               C_I = C_R_S + " " + C_I
           elif R_Check == False:
                C_I = C_I[:-2] #Ain't NO way this worked, Pran's goated yet again
           print(C_I)
           Jug = C_I + Pres
           print(Jug)
-          pass
-     Conjugated = Conjugation(C_Inf, ToBeRemoved, Reflex_Check, Slot)
+          return Jug
+     Conjugated = Conjugation(C_Inf, Reflex_Check, C_Reflexive_Start, Slot)
      print("Leeeeeak")
      #Asked_Spanish = input("Leeeeeak")
      Attempts += 1
