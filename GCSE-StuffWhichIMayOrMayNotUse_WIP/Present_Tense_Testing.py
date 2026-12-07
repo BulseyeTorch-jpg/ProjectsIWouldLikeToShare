@@ -13,19 +13,29 @@ while Attempts != Total_Attempts:
      Inf = random.randint(0, (len(C_ArErIr)-1))
      C_Inf = Infinitive_Verbs_List[ArErIr][Inf]
      print(C_Inf)
-     Ending = random.randint(0,5)
      if C_Inf[-2]+C_Inf[-1] in ("ar", "er", "ir"):
           ToBeRemoved = C_Inf[-2] + C_Inf[-1]
-          print(ToBeRemoved)
           Reflex_Check = False
      else: #Ignore this comment: same as 'elif C_Inf[-4]+C_Inf[-3]+C_Inf[-2]+C_Inf[-1] == "arse" or "erse" or "irse":'
           ToBeRemoved = C_Inf[-4] + C_Inf[-3] + C_Inf[-2] + C_Inf[-1]
-          print(ToBeRemoved)
           Reflex_Check = True
+     Ending = random.randint(0,5)
+     Slot = Present[ArErIr][Ending]
+     def Conjugation(C_I, TBR, R_Check, Pres): 
+          Inf_Length = len(C_I) - 2
+          print(C_I)
+          if R_Check == True: 
+               C_I = C_I[:-4] #removes last 4 letters of the string variable
+          elif R_Check == False:
+               C_I = C_I[:-2] #Ain't NO way this worked, Pran's goated yet again
+          print(C_I)
+          Jug = C_I + Pres
+          print(Jug)
+          pass
+     Conjugated = Conjugation(C_Inf, ToBeRemoved, Reflex_Check, Slot)
      print("Leeeeeak")
      #Asked_Spanish = input("Leeeeeak")
      Attempts += 1
-
 #Abbreviations will go something like "F[irst word]_S[econd word]" [for fuctions maybe [I guess that could be why I use them]]
 #I might exclude 'Irregular' verbs or sort them into their own categor[y/ies] Idk
 
