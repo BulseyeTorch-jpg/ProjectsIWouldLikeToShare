@@ -2,7 +2,7 @@ import random, time
 Infinitive_Verbs_List = [
      ["escuchar","gustar","acostarse","ducharse","despertarse"],
      ["comer","beber"],
-     ["vivir","escribir","ir","ir","ir","irse","irse","irse"]
+     ["vivir","escribir","ser","ser","estar","estar","tener","tener","ir","ir","irse"]
      ]
 Irregular_Present_List = [
     ["estar"],
@@ -39,10 +39,20 @@ while Attempts != Total_Attempts:
           print(C_I)
 
           match C_I:
-               case "me "|"te "|"se "|"nos "|"os "|"se ": #irse
-                    Jug = "Whipperwhippersnapper!"
+               case "s":
+                    TemporaryList = ["soy","eres","es","somos","sois","son"]
+                    Jug = TemporaryList[End]
+               case "est":
+                    TemporaryList = ["estoy","estás","está","estamos","estáis","están"]
+                    Jug = TemporaryList[End]
+               case "ten":
+                    TemporaryList = ["tengo","tienes","tiene","tenemos","tenéis","tienen"]
+                    Jug = TemporaryList[End]
                case "" if R_Check == False: #ir
-                    Jug = "Whippersnapper!"
+                    TemporaryList = ["voy","vas","va","vamos","vais","van"]
+                    Jug = TemporaryList[End]
+               case "me "|"te "|"se "|"nos "|"os "|"se ": #irse
+                    Jug = "WhipperWhippersnapper!"
                case _:
                     Jug = C_I + Pres
 
