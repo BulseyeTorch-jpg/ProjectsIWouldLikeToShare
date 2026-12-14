@@ -4,7 +4,6 @@ print(T_Var)
 HalfA, HalfB, Second, T_V_Es = [], [], False, T_Var.count("E") + T_Var.count("e")
 T_V_L = len(T_Var)
 for i in range(T_V_L):
-    Insertable = T_Var[i]
     if Second == False:
         HalfA.append(T_Var[i])
     elif Second == True:
@@ -15,7 +14,6 @@ for i in range(T_V_L):
         if T_V_Es == 0:
             Second, Changed = True, "o"
             HalfA.pop()
-            print(HalfA) 
 print(HalfA, HalfB)
 def ListSticker(Half):
     StuckHalf = ""
