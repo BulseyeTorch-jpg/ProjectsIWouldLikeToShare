@@ -1,12 +1,29 @@
 import random, time
 T_Var = "ExtraErdinary"
 print(T_Var)
-T_V_Es = T_Var.count("E")
-T_V_L = len(T_Var) - 1
+HalfA, HalfB, Second, T_V_Es = [], [], False, T_Var.count("E")
+T_V_L = len(T_Var)
 print(T_V_L)
 for i in range(T_V_L):
-    time.sleep(0.3)
+    Insertable = T_Var[i]
+    if Second == False:
+        HalfA.append(T_Var[i])
+    elif Second == True:
+        HalfB.append(T_Var[i])
+    time.sleep(0.1)
     if str.lower(T_Var[i]) == "e":
         T_V_Es -= 1
-        print("oxtraordinary")
-print(T_V_Es)
+        if T_V_Es == 0:
+            Second, Changed = True, "o"
+            HalfA.pop()
+            print(HalfA) 
+print(HalfA, HalfB)
+def ListSticker(Half):
+    StuckHalf = ""
+    for i in range(len(Half)):
+        StuckHalf = StuckHalf + Half[i]
+    print(StuckHalf)
+    return StuckHalf
+StuckHalfA, StuckHalfB = ListSticker(HalfA), ListSticker(HalfB)
+Final = StuckHalfA + Changed + StuckHalfB
+print(Final)
