@@ -36,7 +36,8 @@ while Attempts != Total_Attempts:
         print(C_I)
         match C_I:
             case "nev"|"prefer"|"empez"|"me divert"|"te divert"|"se divert"|"nos divert"|"os divert"|"se divert"|"me despert"|"te despert"|"se despert"|"nos despert"|"os despert"|"se despert" if Ending in (0, 1, 2, 5):
-                pass
+                Count_Capital, Count_Smol = "E", "e"
+                C_I = Infinimaker(C_I, Count_Capital, Count_Smol)
             case _:
                 pass
         match C_I:
@@ -56,17 +57,19 @@ while Attempts != Total_Attempts:
     #Asked_Spanish = input("Leeeeeak")
     Attempts += 1
 
+def Infinimaker(C_I, Count_C, Count_S):
+    pass
 T_Var = "Extraordinaryer"
-print(T_Var)
-HalfA, HalfB, Second, T_V_Es = [], [], False, T_Var.count("E") + T_Var.count("e")
-T_V_L = len(T_Var)
+print(C_I)
+HalfA, HalfB, Second, T_V_Es = [], [], False, T_Var.count(Count_C) + T_Var.count(Count_S)
+T_V_L = len(C_I)
 for i in range(T_V_L):
     if Second == False:
-        HalfA.append(T_Var[i])
+        HalfA.append(C_I[i])
     elif Second == True:
-        HalfB.append(T_Var[i])
+        HalfB.append(C_I[i])
     time.sleep(0.1)
-    if str.lower(T_Var[i]) == "e":
+    if str.lower(C_I[i]) == "e":
         T_V_Es -= 1
         if T_V_Es == 0:
             Second, Changed = True, "o"
